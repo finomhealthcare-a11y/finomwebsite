@@ -43,6 +43,7 @@
             --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -1px rgba(0,0,0,0.03);
             --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.05), 0 4px 6px -2px rgba(0,0,0,0.025);
             --finom-accent-blue: #DEEEFF;
+            --finom-section-blue-light: #F2F8FF;
         }
 
         /* =========================================
@@ -572,6 +573,14 @@
             height: 24px;
         }
 
+        .section.core-values {
+            background-color: var(--finom-section-blue-light);
+        }
+
+        .card.value-card {
+            background-color: var(--finom-accent-blue);
+        }
+
         .value-card h3 {
             margin-bottom: 0.75rem;
             font-size: 1.25rem;
@@ -891,7 +900,7 @@
         }
 
         .section.why-choose {
-            background-color: var(--finom-accent-blue);
+            background-color: var(--finom-section-blue-light);
         }
 
         .product-category {
@@ -1309,7 +1318,7 @@
         </section>
 
         <!-- VISION, MISSION & AIM / VALUES -->
-        <section id="mission" class="section core-values bg-light">
+        <section id="mission" class="section core-values">
             <div class="container">
                 <div class="section-header text-center">
                     <h2 class="section-title">Our Vision, Mission & Values</h2>
