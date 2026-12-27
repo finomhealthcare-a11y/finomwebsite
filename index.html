@@ -720,7 +720,118 @@
             color: var(--navy);
             margin: 0;
             word-break: break-word;
+            line-height: 1.15;
         }
+
+        /* Product name typography — matched to packaging branding (title text only) */
+        .product-title .pt-part { font: inherit; color: inherit; letter-spacing: inherit; text-transform: inherit; }
+
+        article[data-product="hyknerv"] .product-title {
+            font-family: ui-rounded, "Arial Rounded MT Bold", "Nunito", "Helvetica Neue", Arial, sans-serif;
+            font-weight: 800;
+            color: #F15A24;
+        }
+
+        article[data-product="vitamee-syrup"] .product-title {
+            font-family: Impact, "Arial Narrow", "Franklin Gothic Medium", Arial, sans-serif;
+            font-weight: 700;
+            color: #1B6B3A;
+            letter-spacing: 0.05em;
+        }
+
+        article[data-product="ginkofin"] .product-title {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-weight: 800;
+            color: #E91E63;
+            letter-spacing: 0.02em;
+        }
+
+        article[data-product="aceget-sp"] .product-title {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+        article[data-product="aceget-sp"] .product-title .pt-part--main { color: #1F2937; }
+        article[data-product="aceget-sp"] .product-title .pt-part--accent { color: #E30613; }
+
+        article[data-product="panom-d"] .product-title {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-weight: 800;
+            color: #1565C0;
+            letter-spacing: 0.03em;
+        }
+
+        article[data-product="opifin-100"] .product-title,
+        article[data-product="opifin-50"] .product-title {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-weight: 800;
+            letter-spacing: -0.01em;
+        }
+        article[data-product="opifin-100"] .product-title .pt-part--main { color: #008B8B; }
+        article[data-product="opifin-100"] .product-title .pt-part--accent { color: #ED1C24; }
+        article[data-product="opifin-50"] .product-title .pt-part--main { color: #2E7D32; }
+        article[data-product="opifin-50"] .product-title .pt-part--accent { color: #ED1C24; }
+
+        article[data-product="olanzon-md-2-5"] .product-title {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-weight: 800;
+            color: #9D1B55;
+            letter-spacing: 0.02em;
+        }
+
+        article[data-product="olanzon-md-5"] .product-title {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-weight: 800;
+            color: #5B52C9;
+            letter-spacing: 0.02em;
+        }
+
+        article[data-product="fitalo-plus-5"] .product-title {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-weight: 800;
+            color: #91278F;
+        }
+
+        article[data-product="fitalo-ls-5"] .product-title {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-weight: 800;
+            color: #0055A5;
+        }
+
+        article[data-product="fitalo-plus-10"] .product-title {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-weight: 800;
+            color: #E64A2E;
+        }
+
+        article[data-product="gabanice-nt"] .product-title {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-weight: 700;
+        }
+        article[data-product="gabanice-nt"] .product-title .pt-part--main { color: #0056B3; }
+        article[data-product="gabanice-nt"] .product-title .pt-part--accent { color: #111827; font-weight: 800; }
+
+        article[data-product="montizin"] .product-title {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-weight: 800;
+            color: #2E7D32;
+            letter-spacing: 0.04em;
+        }
+
+        article[data-product="respinom-plus"] .product-title {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-weight: 800;
+            color: #4A148C;
+            letter-spacing: 0.02em;
+        }
+
+        article[data-product="estraone-2"] .product-title {
+            font-family: Georgia, "Times New Roman", Times, serif;
+            font-weight: 700;
+            color: #C2185B;
+            letter-spacing: 0.02em;
+        }
+        article[data-product="estraone-2"] .product-title .pt-part--accent { color: #AD1457; font-weight: 800; }
 
         .product-category {
             font-size: 0.75rem;
@@ -1192,7 +1303,7 @@
                     </div>
 
                     <div class="grid-3 product-grid" id="productGrid">
-                        <article class="product-card product-card-photo" data-category="tablets" data-name="hyknerv benfotiamine, methylcobalamin, alpha lipoic acid, l-methylfolate, chromium picolinate, myo-inositol & pyridoxine tablets.">
+                        <article class="product-card product-card-photo" data-product="hyknerv" data-category="tablets" data-name="hyknerv benfotiamine, methylcobalamin, alpha lipoic acid, l-methylfolate, chromium picolinate, myo-inositol & pyridoxine tablets.">
                             <div class="product-photo-wrap"><img class="product-photo" src="./assets/medicines/hyknerv.jpg" alt="HYKNERV medicine pack" loading="lazy"></div>
                             <div class="product-card-content">
                                 <div class="product-card-header"><h3 class="product-title">HYKNERV</h3><span class="product-category">Tablets</span></div>
@@ -1200,7 +1311,7 @@
                                 <a href="#contact" class="product-action">Enquire About Product</a>
                             </div>
                         </article>
-                        <article class="product-card product-card-photo" data-category="syrup" data-name="vitamee syrup lycopene, multivitamins, multiminerals & antioxidants syrup. sugar-free formulation.">
+                        <article class="product-card product-card-photo" data-product="vitamee-syrup" data-category="syrup" data-name="vitamee syrup lycopene, multivitamins, multiminerals & antioxidants syrup. sugar-free formulation.">
                             <div class="product-photo-wrap"><img class="product-photo" src="./assets/medicines/vitamee-syrup.jpg" alt="VITAMEE SYRUP medicine pack" loading="lazy"></div>
                             <div class="product-card-content">
                                 <div class="product-card-header"><h3 class="product-title">VITAMEE SYRUP</h3><span class="product-category">Syrup</span></div>
@@ -1208,7 +1319,7 @@
                                 <a href="#contact" class="product-action">Enquire About Product</a>
                             </div>
                         </article>
-                        <article class="product-card product-card-photo" data-category="tablets" data-name="ginkofin omega-3 fatty acid, green tea, ginseng, garlic, ginkgo biloba, lycopene, vitamins & minerals.">
+                        <article class="product-card product-card-photo" data-product="ginkofin" data-category="tablets" data-name="ginkofin omega-3 fatty acid, green tea, ginseng, garlic, ginkgo biloba, lycopene, vitamins & minerals.">
                             <div class="product-photo-wrap"><img class="product-photo" src="./assets/medicines/ginkofin.jpg" alt="GINKOFIN medicine pack" loading="lazy"></div>
                             <div class="product-card-content">
                                 <div class="product-card-header"><h3 class="product-title">GINKOFIN</h3><span class="product-category">Tablets</span></div>
@@ -1216,15 +1327,15 @@
                                 <a href="#contact" class="product-action">Enquire About Product</a>
                             </div>
                         </article>
-                        <article class="product-card product-card-photo" data-category="tablets" data-name="aceget-sp aceclofenac, paracetamol & serratiopeptidase tablets.">
+                        <article class="product-card product-card-photo" data-product="aceget-sp" data-category="tablets" data-name="aceget-sp aceclofenac, paracetamol & serratiopeptidase tablets.">
                             <div class="product-photo-wrap"><img class="product-photo" src="./assets/medicines/aceget-sp.jpg" alt="ACEGET-SP medicine pack" loading="lazy"></div>
                             <div class="product-card-content">
-                                <div class="product-card-header"><h3 class="product-title">ACEGET-SP</h3><span class="product-category">Tablets</span></div>
+                                <div class="product-card-header"><h3 class="product-title"><span class="pt-part pt-part--main">ACEGET</span><span class="pt-part pt-part--accent">-SP</span></h3><span class="product-category">Tablets</span></div>
                                 <p class="product-composition">Aceclofenac, Paracetamol & Serratiopeptidase tablets.</p>
                                 <a href="#contact" class="product-action">Enquire About Product</a>
                             </div>
                         </article>
-                        <article class="product-card product-card-photo" data-category="capsules" data-name="panom-d pantoprazole sodium (gr) & domperidone (pr) capsules.">
+                        <article class="product-card product-card-photo" data-product="panom-d" data-category="capsules" data-name="panom-d pantoprazole sodium (gr) & domperidone (pr) capsules.">
                             <div class="product-photo-wrap"><img class="product-photo" src="./assets/medicines/panom-d.jpg" alt="PANOM-D medicine pack" loading="lazy"></div>
                             <div class="product-card-content">
                                 <div class="product-card-header"><h3 class="product-title">PANOM-D</h3><span class="product-category">Capsules</span></div>
@@ -1232,15 +1343,15 @@
                                 <a href="#contact" class="product-action">Enquire About Product</a>
                             </div>
                         </article>
-                        <article class="product-card product-card-photo" data-category="tablets" data-name="opifin 100 opipramol dihydrochloride tablets 100 mg.">
+                        <article class="product-card product-card-photo" data-product="opifin-100" data-category="tablets" data-name="opifin 100 opipramol dihydrochloride tablets 100 mg.">
                             <div class="product-photo-wrap"><img class="product-photo" src="./assets/medicines/opifin-100.jpg" alt="OPIFIN 100 medicine pack" loading="lazy"></div>
                             <div class="product-card-content">
-                                <div class="product-card-header"><h3 class="product-title">OPIFIN 100</h3><span class="product-category">Tablets</span></div>
+                                <div class="product-card-header"><h3 class="product-title"><span class="pt-part pt-part--main">OPIFIN</span> <span class="pt-part pt-part--accent">100</span></h3><span class="product-category">Tablets</span></div>
                                 <p class="product-composition">Opipramol Dihydrochloride tablets 100 mg.</p>
                                 <a href="#contact" class="product-action">Enquire About Product</a>
                             </div>
                         </article>
-                        <article class="product-card product-card-photo" data-category="tablets" data-name="olanzon md 2.5 olanzapine 2.5 mg mouth-dissolving tablets.">
+                        <article class="product-card product-card-photo" data-product="olanzon-md-2-5" data-category="tablets" data-name="olanzon md 2.5 olanzapine 2.5 mg mouth-dissolving tablets.">
                             <div class="product-photo-wrap"><img class="product-photo" src="./assets/medicines/olanzon-md-2-5.jpg" alt="OLANZON MD 2.5 medicine pack" loading="lazy"></div>
                             <div class="product-card-content">
                                 <div class="product-card-header"><h3 class="product-title">OLANZON MD 2.5</h3><span class="product-category">Tablets</span></div>
@@ -1249,7 +1360,7 @@
                             </div>
                         </article>
 
-                        <article class="product-card product-card-photo" data-category="tablets" data-name="olanzon md 5 olanzapine 5 mg mouth-dissolving tablets.">
+                        <article class="product-card product-card-photo" data-product="olanzon-md-5" data-category="tablets" data-name="olanzon md 5 olanzapine 5 mg mouth-dissolving tablets.">
                             <div class="product-photo-wrap"><img class="product-photo" src="./assets/medicines/olanzon-md-5.jpg" alt="OLANZON MD 5 medicine pack" loading="lazy"></div>
                             <div class="product-card-content">
                                 <div class="product-card-header"><h3 class="product-title">OLANZON MD 5</h3><span class="product-category">Tablets</span></div>
@@ -1257,7 +1368,7 @@
                                 <a href="#contact" class="product-action">Enquire About Product</a>
                             </div>
                         </article>
-                        <article class="product-card product-card-photo" data-category="tablets" data-name="fitalo plus 5 escitalopram & clonazepam tablets.">
+                        <article class="product-card product-card-photo" data-product="fitalo-plus-5" data-category="tablets" data-name="fitalo plus 5 escitalopram & clonazepam tablets.">
                             <div class="product-photo-wrap"><img class="product-photo" src="./assets/medicines/fitalo-plus-5.jpg" alt="FITALO PLUS 5 medicine pack" loading="lazy"></div>
                             <div class="product-card-content">
                                 <div class="product-card-header"><h3 class="product-title">FITALO PLUS 5</h3><span class="product-category">Tablets</span></div>
@@ -1265,7 +1376,7 @@
                                 <a href="#contact" class="product-action">Enquire About Product</a>
                             </div>
                         </article>
-                        <article class="product-card product-card-photo" data-category="tablets" data-name="fitalo ls 5 escitalopram & clonazepam tablets.">
+                        <article class="product-card product-card-photo" data-product="fitalo-ls-5" data-category="tablets" data-name="fitalo ls 5 escitalopram & clonazepam tablets.">
                             <div class="product-photo-wrap"><img class="product-photo" src="./assets/medicines/fitalo-ls-5.jpg" alt="FITALO LS 5 medicine pack" loading="lazy"></div>
                             <div class="product-card-content">
                                 <div class="product-card-header"><h3 class="product-title">FITALO LS 5</h3><span class="product-category">Tablets</span></div>
@@ -1273,15 +1384,15 @@
                                 <a href="#contact" class="product-action">Enquire About Product</a>
                             </div>
                         </article>
-                        <article class="product-card product-card-photo" data-category="tablets" data-name="gabanice nt gabapentin & nortriptyline hydrochloride tablets.">
+                        <article class="product-card product-card-photo" data-product="gabanice-nt" data-category="tablets" data-name="gabanice nt gabapentin & nortriptyline hydrochloride tablets.">
                             <div class="product-photo-wrap"><img class="product-photo" src="./assets/medicines/gabanice-nt.jpg" alt="GABANICE NT medicine pack" loading="lazy"></div>
                             <div class="product-card-content">
-                                <div class="product-card-header"><h3 class="product-title">GABANICE NT</h3><span class="product-category">Tablets</span></div>
+                                <div class="product-card-header"><h3 class="product-title"><span class="pt-part pt-part--main">GABANICE</span> <span class="pt-part pt-part--accent">NT</span></h3><span class="product-category">Tablets</span></div>
                                 <p class="product-composition">Gabapentin & Nortriptyline Hydrochloride tablets.</p>
                                 <a href="#contact" class="product-action">Enquire About Product</a>
                             </div>
                         </article>
-                        <article class="product-card product-card-photo" data-category="tablets" data-name="montizin levocetirizine hydrochloride & montelukast sodium tablets.">
+                        <article class="product-card product-card-photo" data-product="montizin" data-category="tablets" data-name="montizin levocetirizine hydrochloride & montelukast sodium tablets.">
                             <div class="product-photo-wrap"><img class="product-photo" src="./assets/medicines/montizin.jpg" alt="MONTIZIN medicine pack" loading="lazy"></div>
                             <div class="product-card-content">
                                 <div class="product-card-header"><h3 class="product-title">MONTIZIN</h3><span class="product-category">Tablets</span></div>
@@ -1289,7 +1400,7 @@
                                 <a href="#contact" class="product-action">Enquire About Product</a>
                             </div>
                         </article>
-                        <article class="product-card product-card-photo" data-category="tablets" data-name="fitalo plus 10 escitalopram & clonazepam tablets.">
+                        <article class="product-card product-card-photo" data-product="fitalo-plus-10" data-category="tablets" data-name="fitalo plus 10 escitalopram & clonazepam tablets.">
                             <div class="product-photo-wrap"><img class="product-photo" src="./assets/medicines/fitalo-plus-10.jpg" alt="FITALO PLUS 10 medicine pack" loading="lazy"></div>
                             <div class="product-card-content">
                                 <div class="product-card-header"><h3 class="product-title">FITALO PLUS 10</h3><span class="product-category">Tablets</span></div>
@@ -1297,21 +1408,21 @@
                                 <a href="#contact" class="product-action">Enquire About Product</a>
                             </div>
                         </article>
-                        <article class="product-card product-card-photo" data-category="tablets" data-name="opifin 50 opipramol dihydrochloride tablets 50 mg.">
+                        <article class="product-card product-card-photo" data-product="opifin-50" data-category="tablets" data-name="opifin 50 opipramol dihydrochloride tablets 50 mg.">
                             <div class="product-photo-wrap"><img class="product-photo" src="./assets/medicines/opifin-50.jpg" alt="OPIFIN 50 medicine pack" loading="lazy"></div>
                             <div class="product-card-content">
-                                <div class="product-card-header"><h3 class="product-title">OPIFIN 50</h3><span class="product-category">Tablets</span></div>
+                                <div class="product-card-header"><h3 class="product-title"><span class="pt-part pt-part--main">OPIFIN</span> <span class="pt-part pt-part--accent">50</span></h3><span class="product-category">Tablets</span></div>
                                 <p class="product-composition">Opipramol Dihydrochloride tablets 50 mg.</p>
                                 <a href="#contact" class="product-action">Enquire About Product</a>
                             </div>
                         </article>
-                        <article class="product-card product-card-photo" data-category="tablets" data-name="respinom plus 2/3 risperidone trihexyphenidyl">
+                        <article class="product-card product-card-photo" data-product="respinom-plus" data-category="tablets" data-name="respinom plus 2/3 risperidone trihexyphenidyl">
                             <div class="product-photo-wrap product-photo-placeholder"><span>Product image<br>coming soon</span></div>
                             <div class="product-card-content"><div class="product-card-header"><h3 class="product-title">RESPINOM PLUS 2/3</h3><span class="product-category">Tablets</span></div><p class="product-composition">Risperidone 2/3 mg + Trihexyphenidyl 2 mg mouth-dissolving tablets.</p><a href="#contact" class="product-action">Enquire About Product</a></div>
                         </article>
-                        <article class="product-card product-card-photo" data-category="tablets" data-name="estraone-2 estradiol valerate">
+                        <article class="product-card product-card-photo" data-product="estraone-2" data-category="tablets" data-name="estraone-2 estradiol valerate">
                             <div class="product-photo-wrap product-photo-placeholder"><span>Product image<br>coming soon</span></div>
-                            <div class="product-card-content"><div class="product-card-header"><h3 class="product-title">ESTRAONE-2</h3><span class="product-category">Tablets</span></div><p class="product-composition">Estradiol Valerate 2 mg.</p><a href="#contact" class="product-action">Enquire About Product</a></div>
+                            <div class="product-card-content"><div class="product-card-header"><h3 class="product-title">ESTRAONE<span class="pt-part pt-part--accent">-2</span></h3><span class="product-category">Tablets</span></div><p class="product-composition">Estradiol Valerate 2 mg.</p><a href="#contact" class="product-action">Enquire About Product</a></div>
                         </article>
                     </div>
 
