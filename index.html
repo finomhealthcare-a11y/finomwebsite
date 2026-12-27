@@ -533,6 +533,7 @@
         #about .about-content .brand-name-highlight,
         #contact .contact-info .brand-name-highlight {
             color: var(--primary-blue);
+            font-weight: 700;
         }
 
         .company-details {
@@ -591,17 +592,30 @@
             position: relative;
         }
 
-        .finom-watermark::before {
+        .card.value-card.finom-watermark::before {
             content: "";
             position: absolute;
             inset: 0;
             z-index: 0;
             pointer-events: none;
-            opacity: 0.2;
+            opacity: 0.09;
             background-image: url('./logo.jpg');
             background-repeat: no-repeat;
-            background-size: contain;
-            background-position: right bottom;
+            background-size: 36% auto;
+            background-position: center;
+        }
+
+        .section.why-choose.finom-watermark::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            opacity: 0.09;
+            background-image: url('./logo.jpg');
+            background-repeat: no-repeat;
+            background-size: 22% auto;
+            background-position: center;
         }
 
         .finom-watermark > * {
