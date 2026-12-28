@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://finomwebsite.vercel.app/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url><loc>https://finomwebsite.vercel.app/products/hyknerv/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/vitamee-syrup/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/ginkofin/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/aceget-sp/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/panom-d/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/olanzon-md-2-5/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/olanzon-md-5/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/fitalo-ls-5/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/gabanice-nt/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/montizin/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/fitalo-plus-5/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/fitalo-plus-10/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/opifin-50/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/fimckd3/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/rospihex-plus-2/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://finomwebsite.vercel.app/products/rospihex-plus-3/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>
