@@ -1,4 +1,23 @@
+# Finom Healthcare — crawler policy
+# Canonical host: https://finomhealthcare.com
+# Public marketing pages may be indexed. Do not invent blocked paths.
+
 User-agent: *
 Allow: /
 
-Sitemap: https://finomwebsite.vercel.app/sitemap.xml
+# Search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI / answer-engine crawlers (GEO/AEO): allow public pages so product
+# and company facts can be cited. No private or paywalled content on this site.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://finomhealthcare.com/sitemap.xml
