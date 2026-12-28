@@ -270,7 +270,7 @@ ul { list-style: none; }
 .product-hero {
     display: grid;
     gap: 2.5rem;
-    align-items: start;
+    align-items: center;
     margin-bottom: 3rem;
 }
 
@@ -278,6 +278,7 @@ ul { list-style: none; }
     .product-hero {
         grid-template-columns: 1fr 1fr;
         gap: 3rem;
+        align-items: center;
     }
 }
 
