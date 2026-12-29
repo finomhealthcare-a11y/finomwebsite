@@ -90,19 +90,26 @@
     ]
 }
     </script>
+    <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 </head>
 <body data-product="ginkofin">
+    <a class="skip-link" href="#main">Skip to main content</a>
     <header id="header" class="site-header">
         <div class="container header-container">
-            <a href="../../index.html#home" class="brand-logo" aria-label="Finom Healthcare Home">
-                <img src="../../logo.jpg" alt="Finom Healthcare Logo" class="company-logo" width="65" height="65">
+            <a href="../../index.html#home" class="brand-logo">
+                <img src="../../logo.jpg" alt="" class="company-logo" width="65" height="65">
                 <span class="brand-text">FINOM<span class="light-text">Healthcare</span></span>
             </a>
-            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
-            <label for="nav-toggle" class="mobile-toggle" aria-label="Toggle Menu">
-                <span class="hamburger"></span>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="mobile-toggle">
+                <span class="hamburger" aria-hidden="true"></span>
+                <span class="visually-hidden">Toggle menu</span>
             </label>
-            <nav class="main-nav" aria-label="Main Navigation">
+            <nav id="primary-nav" class="main-nav" aria-label="Primary">
                 <ul class="nav-list">
                     <li><a href="../../index.html#home" class="nav-link">Home</a></li>
                     <li><a href="../../index.html#about" class="nav-link">About Us</a></li>
@@ -115,7 +122,7 @@
         </div>
     </header>
 
-    <main class="product-main">
+    <main id="main" class="product-main">
         <div class="container">
             <nav class="breadcrumb" aria-label="Breadcrumb">
                 <a href="../../index.html#home">Home</a>
@@ -127,7 +134,10 @@
 
             <div class="product-hero">
                 <div class="product-image-panel">
-                    <img src="../../assets/medicines/ginkofin.jpg" alt="GINKOFIN tablets pack from Finom Healthcare" width="2048" height="1462" fetchpriority="high">
+                    <picture>
+                        <source type="image/webp" srcset="../../assets/medicines/ginkofin-480.webp 480w, ../../assets/medicines/ginkofin-800.webp 800w, ../../assets/medicines/ginkofin-1200.webp 1200w" sizes="(min-width: 768px) 40vw, 90vw">
+                        <img src="../../assets/medicines/ginkofin.jpg" alt="GINKOFIN tablets pack from Finom Healthcare" width="2048" height="1462" sizes="(min-width: 768px) 40vw, 90vw" fetchpriority="high" decoding="async">
+                    </picture>
                 </div>
                 <div class="product-info-panel">
                     <span class="product-category-badge">Tablets</span>
@@ -143,9 +153,10 @@
                         <dd>Omega-3 fatty acid, Green Tea, Ginseng, Garlic, Ginkgo Biloba, Lycopene, vitamins &amp; minerals.</dd>
                     </dl>
                     <div class="product-actions">
-                        <a class="btn btn-primary" href="../../index.html?enquiry=product&product=GINKOFIN#contact">Enquire About This Product</a>
+                        <a class="btn btn-primary product-enquiry-cta" href="../../index.html?enquiry=product&product=GINKOFIN#contact" data-track-enquiry="true" data-product-slug="ginkofin">Request B2B Wholesale Enquiry</a>
                         <a class="btn btn-outline" href="../../index.html#products">Back to Catalogue</a>
                     </div>
+                    <p class="product-cta-note">For authorised distributors, chemists and healthcare professionals in India.</p>
                 </div>
             </div>
 
@@ -158,19 +169,34 @@
                 <div class="related-grid">
                     <article class="related-card">
                         <a class="related-card-link" href="../vitamee-syrup/" aria-label="View VITAMEE SYRUP"></a>
-                        <div class="related-thumb"><img src="../../assets/medicines/vitamee-syrup.jpg" alt="VITAMEE SYRUP pack from Finom Healthcare" loading="lazy" width="2048" height="1462"></div>
+                        <div class="related-thumb">
+                            <picture>
+                                <source type="image/webp" srcset="../../assets/medicines/vitamee-syrup-480.webp 480w, ../../assets/medicines/vitamee-syrup-800.webp 800w" sizes="(min-width: 600px) 30vw, 80vw">
+                                <img src="../../assets/medicines/vitamee-syrup.jpg" alt="VITAMEE SYRUP pack from Finom Healthcare" loading="lazy" decoding="async" width="2048" height="1462" sizes="(min-width: 600px) 30vw, 80vw">
+                            </picture>
+                        </div>
                         <h3>VITAMEE SYRUP</h3>
                         <p>Lycopene, multivitamins, multiminerals &amp; antioxidants syrup. Sugar-fr…</p>
                     </article>
                     <article class="related-card">
                         <a class="related-card-link" href="../hyknerv/" aria-label="View HYKNERV"></a>
-                        <div class="related-thumb"><img src="../../assets/medicines/hyknerv.jpg" alt="HYKNERV pack from Finom Healthcare" loading="lazy" width="2048" height="1462"></div>
+                        <div class="related-thumb">
+                            <picture>
+                                <source type="image/webp" srcset="../../assets/medicines/hyknerv-480.webp 480w, ../../assets/medicines/hyknerv-800.webp 800w" sizes="(min-width: 600px) 30vw, 80vw">
+                                <img src="../../assets/medicines/hyknerv.jpg" alt="HYKNERV pack from Finom Healthcare" loading="lazy" decoding="async" width="2048" height="1462" sizes="(min-width: 600px) 30vw, 80vw">
+                            </picture>
+                        </div>
                         <h3>HYKNERV</h3>
                         <p>Benfotiamine, Methylcobalamin, Alpha Lipoic Acid, L-methylfolate, Chr…</p>
                     </article>
                     <article class="related-card">
                         <a class="related-card-link" href="../fimckd3/" aria-label="View FiMckD₃"></a>
-                        <div class="related-thumb"><img src="../../assets/medicines/fimckd3.jpg" alt="FiMckD₃ pack from Finom Healthcare" loading="lazy" width="2048" height="1462"></div>
+                        <div class="related-thumb">
+                            <picture>
+                                <source type="image/webp" srcset="../../assets/medicines/fimckd3-480.webp 480w, ../../assets/medicines/fimckd3-800.webp 800w" sizes="(min-width: 600px) 30vw, 80vw">
+                                <img src="../../assets/medicines/fimckd3.jpg" alt="FiMckD₃ pack from Finom Healthcare" loading="lazy" decoding="async" width="2048" height="1462" sizes="(min-width: 600px) 30vw, 80vw">
+                            </picture>
+                        </div>
                         <h3>FiMckD₃</h3>
                         <p>Calcium Citrate Malate, Methylcobalamin, Zinc Oxide, Magnesium L-Thre…</p>
                     </article>
@@ -183,7 +209,7 @@
         <div class="container footer-grid">
             <div class="footer-brand">
                 <a href="../../index.html#home" class="brand-logo footer-logo">
-                    <img src="../../logo.jpg" alt="Finom Healthcare Logo" class="company-logo" width="65" height="65">
+                    <img src="../../logo.jpg" alt="" class="company-logo" width="65" height="65">
                     <span class="light-text" style="color:#cbd5e1;">Finom Healthcare</span>
                 </a>
                 <p class="footer-desc">Dedicated to strengthening healthcare accessibility through pharmaceutical solutions, responsible business practices and trusted partnerships.</p>
@@ -203,7 +229,8 @@
                 <h4>Contact</h4>
                 <p>Office No. 106, Mangeshi Elite II,<br> Rambaug No. 04, Chikanghar,<br> Kalyan, Thane, Maharashtra – 421301, India.</p>
                 <p style="margin-top: 1rem;"><strong>CIN:</strong> U46497MH2023PTC412394</p>
-                <p style="margin-top: 0.5rem;"><strong>Email:</strong> finomhealthcare@gmail.com</p>
+                <p style="margin-top: 0.5rem;"><strong>Email:</strong> <a href="mailto:finomhealthcare@gmail.com">finomhealthcare@gmail.com</a></p>
+                <p style="margin-top: 0.5rem;"><strong>Phone:</strong> <a href="tel:+919321297111">9321297111</a></p>
             </div>
         </div>
         <div class="container footer-bottom">
@@ -217,5 +244,6 @@
             <p>Product information is provided for general reference and is intended for healthcare professionals and authorized business stakeholders. Product compositions and regulatory information should be verified against approved product documentation. Medicines should be used only under appropriate medical guidance.</p>
         </div>
     </footer>
+<script src="../../assets/js/analytics.js" defer></script>
 </body>
 </html>

@@ -287,19 +287,26 @@ TEMPLATE = """<!DOCTYPE html>
     <script type="application/ld+json">
 {json_ld}
     </script>
+    <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+</script>
 </head>
 <body data-product="{slug}">
+    <a class="skip-link" href="#main">Skip to main content</a>
     <header id="header" class="site-header">
         <div class="container header-container">
-            <a href="../../index.html#home" class="brand-logo" aria-label="Finom Healthcare Home">
-                <img src="../../logo.jpg" alt="Finom Healthcare Logo" class="company-logo" width="65" height="65">
+            <a href="../../index.html#home" class="brand-logo">
+                <img src="../../logo.jpg" alt="" class="company-logo" width="65" height="65">
                 <span class="brand-text">FINOM<span class="light-text">Healthcare</span></span>
             </a>
-            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
-            <label for="nav-toggle" class="mobile-toggle" aria-label="Toggle Menu">
-                <span class="hamburger"></span>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="mobile-toggle">
+                <span class="hamburger" aria-hidden="true"></span>
+                <span class="visually-hidden">Toggle menu</span>
             </label>
-            <nav class="main-nav" aria-label="Main Navigation">
+            <nav id="primary-nav" class="main-nav" aria-label="Primary">
                 <ul class="nav-list">
                     <li><a href="../../index.html#home" class="nav-link">Home</a></li>
                     <li><a href="../../index.html#about" class="nav-link">About Us</a></li>
@@ -312,7 +319,7 @@ TEMPLATE = """<!DOCTYPE html>
         </div>
     </header>
 
-    <main class="product-main">
+    <main id="main" class="product-main">
         <div class="container">
             <nav class="breadcrumb" aria-label="Breadcrumb">
                 <a href="../../index.html#home">Home</a>
@@ -324,7 +331,10 @@ TEMPLATE = """<!DOCTYPE html>
 
             <div class="product-hero">
                 <div class="product-image-panel">
-                    <img src="../../assets/medicines/{slug}.jpg" alt="{image_alt}" width="{img_w}" height="{img_h}" fetchpriority="high">
+                    <picture>
+                        <source type="image/webp" srcset="../../assets/medicines/{slug}-480.webp 480w, ../../assets/medicines/{slug}-800.webp 800w, ../../assets/medicines/{slug}-1200.webp 1200w" sizes="(min-width: 768px) 40vw, 90vw">
+                        <img src="../../assets/medicines/{slug}.jpg" alt="{image_alt}" width="{img_w}" height="{img_h}" sizes="(min-width: 768px) 40vw, 90vw" fetchpriority="high" decoding="async">
+                    </picture>
                 </div>
                 <div class="product-info-panel">
                     <span class="product-category-badge">{category}</span>
@@ -340,9 +350,10 @@ TEMPLATE = """<!DOCTYPE html>
                         <dd>{composition_esc}</dd>
                     </dl>
                     <div class="product-actions">
-                        <a class="btn btn-primary" href="{enquiry_href}">Enquire About This Product</a>
+                        <a class="btn btn-primary product-enquiry-cta" href="{enquiry_href}" data-track-enquiry="true" data-product-slug="{slug}">Request B2B Wholesale Enquiry</a>
                         <a class="btn btn-outline" href="../../index.html#products">Back to Catalogue</a>
                     </div>
+                    <p class="product-cta-note">For authorised distributors, chemists and healthcare professionals in India.</p>
                 </div>
             </div>
 
@@ -363,7 +374,7 @@ TEMPLATE = """<!DOCTYPE html>
         <div class="container footer-grid">
             <div class="footer-brand">
                 <a href="../../index.html#home" class="brand-logo footer-logo">
-                    <img src="../../logo.jpg" alt="Finom Healthcare Logo" class="company-logo" width="65" height="65">
+                    <img src="../../logo.jpg" alt="" class="company-logo" width="65" height="65">
                     <span class="light-text" style="color:#cbd5e1;">Finom Healthcare</span>
                 </a>
                 <p class="footer-desc">Dedicated to strengthening healthcare accessibility through pharmaceutical solutions, responsible business practices and trusted partnerships.</p>
@@ -383,7 +394,8 @@ TEMPLATE = """<!DOCTYPE html>
                 <h4>Contact</h4>
                 <p>Office No. 106, Mangeshi Elite II,<br> Rambaug No. 04, Chikanghar,<br> Kalyan, Thane, Maharashtra – 421301, India.</p>
                 <p style="margin-top: 1rem;"><strong>CIN:</strong> U46497MH2023PTC412394</p>
-                <p style="margin-top: 0.5rem;"><strong>Email:</strong> finomhealthcare@gmail.com</p>
+                <p style="margin-top: 0.5rem;"><strong>Email:</strong> <a href="mailto:finomhealthcare@gmail.com">finomhealthcare@gmail.com</a></p>
+                <p style="margin-top: 0.5rem;"><strong>Phone:</strong> <a href="tel:+919321297111">9321297111</a></p>
             </div>
         </div>
         <div class="container footer-bottom">
@@ -397,6 +409,7 @@ TEMPLATE = """<!DOCTYPE html>
             <p>Product information is provided for general reference and is intended for healthcare professionals and authorized business stakeholders. Product compositions and regulatory information should be verified against approved product documentation. Medicines should be used only under appropriate medical guidance.</p>
         </div>
     </footer>
+<script src="../../assets/js/analytics.js" defer></script>
 </body>
 </html>
 """
@@ -410,7 +423,12 @@ def related_block(slug: str) -> str:
     alt = html.escape(f"{p['name']} pack from Finom Healthcare")
     return f"""                    <article class="related-card">
                         <a class="related-card-link" href="../{slug}/" aria-label="View {html.escape(p['name'])}"></a>
-                        <div class="related-thumb"><img src="../../assets/medicines/{slug}.jpg" alt="{alt}" loading="lazy" width="{IMG_W}" height="{IMG_H}"></div>
+                        <div class="related-thumb">
+                            <picture>
+                                <source type="image/webp" srcset="../../assets/medicines/{slug}-480.webp 480w, ../../assets/medicines/{slug}-800.webp 800w" sizes="(min-width: 600px) 30vw, 80vw">
+                                <img src="../../assets/medicines/{slug}.jpg" alt="{alt}" loading="lazy" decoding="async" width="{IMG_W}" height="{IMG_H}" sizes="(min-width: 600px) 30vw, 80vw">
+                            </picture>
+                        </div>
                         <h3>{html.escape(p['name'])}</h3>
                         <p>{html.escape(comp_short)}</p>
                     </article>"""
