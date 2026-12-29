@@ -1477,12 +1477,24 @@
             min-height: 44px;
         }
 
-        .footer-contact a {
-            color: #cbd5e1;
+        .footer-contact p:has(a[href^="mailto:"]),
+        .footer-contact p:has(a[href^="tel:"]) {
+            color: #FFFFFF;
+            font-weight: 700;
         }
 
-        .footer-contact a:hover {
-            color: var(--white);
+        .footer-contact p:has(a[href^="mailto:"]) a,
+        .footer-contact p:has(a[href^="tel:"]) a {
+            color: #FFFFFF;
+            font-weight: 700;
+        }
+
+        .footer-contact p:has(a[href^="mailto:"]) a:hover,
+        .footer-contact p:has(a[href^="tel:"]) a:hover,
+        .footer-contact p:has(a[href^="mailto:"]) a:focus-visible,
+        .footer-contact p:has(a[href^="tel:"]) a:focus-visible {
+            color: #FFFFFF;
+            text-decoration: underline;
         }
 
         .footer-legal a:hover {
@@ -1984,7 +1996,7 @@
                 </div>
                 <div class="faq-list">
                     <details class="faq-item">
-                        <summary>Who is Finom Healthcare?</summary>
+                        <summary>About Finom</summary>
                         <p>Finom Healthcare Private Limited is an Indian pharmaceutical and healthcare company engaged in the wholesale trading of pharmaceutical and medical products. Established in 2023 (incorporated 17 October 2023; CIN U46497MH2023PTC412394), the company is listed as Active and aims to build meaningful relationships across the healthcare ecosystem through professional service and responsible business practices.</p>
                     </details>
                     <details class="faq-item">

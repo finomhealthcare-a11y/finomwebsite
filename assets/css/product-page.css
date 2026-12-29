@@ -688,12 +688,24 @@ body[data-product="rospihex-plus-3"] .product-page-title {
     min-height: 44px;
 }
 
-.footer-contact a {
-    color: #cbd5e1;
+.footer-contact p:has(a[href^="mailto:"]),
+.footer-contact p:has(a[href^="tel:"]) {
+    color: #FFFFFF;
+    font-weight: 700;
 }
 
-.footer-contact a:hover {
-    color: var(--white);
+.footer-contact p:has(a[href^="mailto:"]) a,
+.footer-contact p:has(a[href^="tel:"]) a {
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.footer-contact p:has(a[href^="mailto:"]) a:hover,
+.footer-contact p:has(a[href^="tel:"]) a:hover,
+.footer-contact p:has(a[href^="mailto:"]) a:focus-visible,
+.footer-contact p:has(a[href^="tel:"]) a:focus-visible {
+    color: #FFFFFF;
+    text-decoration: underline;
 }
 
 .footer-legal a:hover { color: var(--white); }
